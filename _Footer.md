@@ -1,1 +1,1 @@
-https://github.com/miller-coder/random-number-generation.wiki.git
+https://github.com/miller-coder/random-number-generation.wiki.git/
